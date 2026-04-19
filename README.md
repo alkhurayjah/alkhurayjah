@@ -12,11 +12,11 @@
 
 ## 🚀 About Me
 
-I'm a passionate **AI and Data Science** developer with hands-on experience in building intelligent systems, APIs, and web applications. I love exploring cutting-edge AI technologies and turning ideas into practical solutions.
+I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq Academy** in the **Data Science & AI bootcamp**. I'm passionate about building intelligent systems, APIs, and web applications, and love exploring cutting-edge AI technologies.
 
+- 🎓 CS Graduate | 🏫 Student at **Tuwaiq Academy** — DS & AI Bootcamp
 - 🔭 Currently working on **AI & Machine Learning projects**
 - 🌱 Always learning and expanding my skills in **Deep Learning & LLMs**
-- 💬 Ask me about **Python, AI, FastAPI, Docker, or Data Science**
 - 📫 Reach me at: **abdullah.alkhurayjah@gmail.com**
 
 ---
@@ -76,6 +76,12 @@ I'm a passionate **AI and Data Science** developer with hands-on experience in b
 <p align="center">
   <a href="mailto:abdullah.alkhurayjah@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abdullah-alkhurayjah/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.kaggle.com/abdullahsaleh5su">
+    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
   <a href="https://github.com/alkhurayjah">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
