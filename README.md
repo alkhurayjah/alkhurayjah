@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Abdullah 👋</h1>
+<h1 align="center">Hi there, I'm Abdullah </h1>
 
 <p align="center">
   <b>AI Engineer & Data Scientist | Python Developer | Web Developer</b>
@@ -10,20 +10,20 @@
 
 ---
 
-## 🚀 About Me
+##  About Me
 
 I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq Academy** in the **Data Science & AI bootcamp**. I'm passionate about building intelligent systems, APIs, and web applications, and love exploring cutting-edge AI technologies.
 
-- 🎓 CS Graduate | 🏫 Student at **Tuwaiq Academy** — DS & AI Bootcamp
-- 🔭 Currently working on **AI & Machine Learning projects**
-- 🌱 Always learning and expanding my skills in **Deep Learning & LLMs**
-- 📫 Reach me at: **abdullah.alkhurayjah@gmail.com**
+-  CS Graduate | Student at **Tuwaiq Academy** — DS & AI Bootcamp
+-  Currently working on **AI & Machine Learning projects**
+-  Always learning and expanding my skills in **Deep Learning & LLMs**
+-  Reach me at: **abdullah.alkhurayjah@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 🤖 AI & Data Science
+###  AI & Data Science
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -31,12 +31,12 @@ I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-### 🌐 Web Development
+###  Web Development
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### ⚙️ Backend & DevOps
+###  Backend & DevOps
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
@@ -60,7 +60,7 @@ I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq 
 
 ---
 
-## 🌟 Featured Projects
+##  Featured Projects
 
 | Project | Description | Tech |
 |--------|-------------|------|
@@ -71,7 +71,7 @@ I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq 
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <a href="mailto:abdullah.alkhurayjah@gmail.com">
