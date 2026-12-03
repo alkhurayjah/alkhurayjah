@@ -1,48 +1,70 @@
-<h1 align="center">Hi there, I'm Abdullah </h1>
-
+<!-- Header -->
 <p align="center">
-  <b>AI Engineer & Data Scientist | Python Developer | Web Developer</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:7F5AF0&height=200&section=header&text=Abdullah%20Alkhurayjah&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Product%20Manager%20%7C%20AI%20Skills%20Developer&descAlignY=58&descSize=18&animation=fadeIn" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning+Engineer;Data+Scientist+%7C+Python+Developer;FastAPI+%7C+Docker+%7C+Web+Developer;Always+learning+new+technologies!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7F5AF0&center=true&vCenter=true&width=650&lines=Product+Manager+building+AI-powered+products;Designing+%26+shipping+AI+Skills+and+Agents;Turning+ideas+into+products+people+love;From+problem+%E2%86%92+prototype+%E2%86%92+launch+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:abdullah.alkhurayjah@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-7F5AF0?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=alkhurayjah&style=for-the-badge&color=7F5AF0&label=Profile+Views" />
 </p>
 
 ---
 
-##  About Me
+## 👋 About Me
 
-I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq Academy** in the **Data Science & AI bootcamp**. I'm passionate about building intelligent systems, APIs, and web applications, and love exploring cutting-edge AI technologies.
+I'm a **Product Manager** and **AI Skills Developer** who sits at the intersection of product, data and AI. I define the *why* and the *what*, then roll up my sleeves to build the *how* — designing AI skills, agents and automations that turn complex workflows into simple, delightful experiences.
 
--  CS Graduate | Student at **Tuwaiq Academy** — DS & AI Bootcamp
--  Currently working on **AI & Machine Learning projects**
--  Always learning and expanding my skills in **Deep Learning & LLMs**
--  Reach me at: **abdullah.alkhurayjah@gmail.com**
+```yaml
+name: Abdullah Alkhurayjah
+role: Product Manager & AI Skills Developer
+focus:
+  - AI-powered product strategy & roadmaps
+  - Building AI skills, agents & LLM workflows
+  - Prompt engineering & automation
+background: Computer Science graduate · Data Science & AI (Tuwaiq Academy)
+motto: "Ship fast, learn faster."
+```
 
 ---
 
-##  Tech Stack
+## 🚀 What I Do
 
-###  AI & Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+| 🧭 Product Management | 🤖 AI Skills Development |
+|:---|:---|
+| Product vision, strategy & roadmaps | Designing & building AI skills and agents |
+| User research & problem discovery | LLM workflows, prompt engineering & evaluation |
+| Writing PRDs & user stories | Integrating AI into real products via APIs |
+| Prioritization, metrics & KPIs | Automation & rapid prototyping |
+| Leading cross-functional teams | Turning business needs into AI solutions |
 
-###  Web Development
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+---
 
-###  Backend & DevOps
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)
+## 🛠️ Tech Stack & Tools
 
-### 🤖 AI Prompting & Hosting
+**AI & LLMs**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-7F5AF0?style=for-the-badge&logo=openai&logoColor=white)
+
+**Development & Data**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,js,html,css,tensorflow,sklearn,git,github&theme=dark" />
+</p>
+
+**Product & Collaboration**
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Miro](https://img.shields.io/badge/Miro-050038?style=for-the-badge&logo=miro&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ---
@@ -50,46 +72,20 @@ I'm a **Computer Science graduate** currently enrolled as a student at **Tuwaiq 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alkhurayjah&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alkhurayjah&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=alkhurayjah&theme=tokyonight" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alkhurayjah&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alkhurayjah&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-##  Featured Projects
-
-| Project | Description | Tech |
-|--------|-------------|------|
-| [aseel-perfume-authenticator](https://github.com/alkhurayjah/aseel-perfume-authenticator) | Perfume authentication system using ML | Jupyter, Python |
-| [Building-FastAPI-Projects-with-Google-Antigravity-AI-Docker](https://github.com/alkhurayjah/Building-FastAPI-Projects-with-Google-Antigravity-AI-Docker) | FastAPI + AI + Docker projects | FastAPI, Docker, HTML |
-| [Budget-Tracker](https://github.com/alkhurayjah/Budget-Tracker) | Smart budget tracker with Streamlit | Python, Streamlit |
-| [Deep-Q-Learning](https://github.com/alkhurayjah/Deep-Q-Learning) | Deep Q-Learning for RL education | Python, Jupyter |
-
----
-
-##  Connect With Me
-
-<p align="center">
-  <a href="mailto:abdullah.alkhurayjah@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abdullah-alkhurayjah/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.kaggle.com/abdullahsaleh5su">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-  </a>
-  <a href="https://github.com/alkhurayjah">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <img src="https://streak-stats.demolab.com?user=alkhurayjah&theme=tokyonight&hide_border=true&background=0D1117&ring=7F5AF0&fire=7F5AF0&currStreakLabel=7F5AF0" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alkhurayjah&color=58A6FF&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <i>💡 Building products where AI does the heavy lifting — and people get the magic.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:203A43,100:0F2027&height=120&section=footer" />
 </p>
